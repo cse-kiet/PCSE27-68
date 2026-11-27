@@ -1,0 +1,28 @@
+{
+  "resize": [
+    224,
+    224
+  ],
+  "grayscale_to_rgb": true,
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "train_augmentation": {
+    "random_resized_crop_scale": [
+      0.9,
+      1.0
+    ],
+    "random_horizontal_flip_p": 0.5,
+    "random_rotation_degrees": 10,
+    "color_jitter_brightness": 0.1,
+    "color_jitter_contrast": 0.1
+  },
+  "eval_pipeline": "deterministic: grayscale->3ch, resize, normalize (no augmentation)"
+}

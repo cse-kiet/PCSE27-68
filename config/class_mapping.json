@@ -1,0 +1,38 @@
+{
+  "classes": [
+    "ABCA4",
+    "BEST1",
+    "EFEMP1",
+    "EYS",
+    "MYO7A",
+    "PRPH2",
+    "RPGR",
+    "RS1",
+    "TIMP3",
+    "USH2A"
+  ],
+  "class_to_idx": {
+    "ABCA4": 0,
+    "BEST1": 1,
+    "EFEMP1": 2,
+    "EYS": 3,
+    "MYO7A": 4,
+    "PRPH2": 5,
+    "RPGR": 6,
+    "RS1": 7,
+    "TIMP3": 8,
+    "USH2A": 9
+  },
+  "idx_to_class": {
+    "0": "ABCA4",
+    "1": "BEST1",
+    "2": "EFEMP1",
+    "3": "EYS",
+    "4": "MYO7A",
+    "5": "PRPH2",
+    "6": "RPGR",
+    "7": "RS1",
+    "8": "TIMP3",
+    "9": "USH2A"
+  }
+}
